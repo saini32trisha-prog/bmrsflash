@@ -1,0 +1,31 @@
+plugins { id "com.android.application" }
+
+android {
+    namespace "com.bmsrflash.bmsrtools"
+    compileSdk 37
+
+    defaultConfig {
+        applicationId "com.bmsrflash.bmsrtools"
+        minSdk 21          // Android 5.0
+        targetSdk 37       // Android 17
+        versionCode 21     // must be higher than any build already uploaded
+        versionName "2.1"
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile("proguard-android-optimize.txt")
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // 8.0.0 is the newest Billing Library that supports Android 5.0.
+    // To use 9.x you must raise minSdk to 23.
+    implementation "com.android.billingclient:billing:8.0.0"
+}

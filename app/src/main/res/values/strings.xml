@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">BMRS FlashLight</string>
+    <!-- Play Console > Monetise > Monetisation setup > Licensing: paste the Base64 RSA key. -->
+    <string name="play_license_key" translatable="false"></string>
+</resources>
